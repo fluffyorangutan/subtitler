@@ -1,0 +1,5 @@
+#!/bin/sh
+# subplay · wrapper. finds its own folder, so you can move the whole project.
+set -e
+SELF=$(cd "$(dirname "$0")/.." && pwd)
+exec "$SELF/.venv/bin/python" "$SELF/subplay.py" "$@"

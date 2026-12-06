@@ -1,0 +1,11 @@
+{
+  "name": "Subs and Sync",
+  "identifier": "io.github.fluffyorangutan.subplay",
+  "version": "1.0.0",
+  "description": "subtitles · find · sync · style",
+  "author": {
+    "name": "fluffyorangutan"
+  },
+  "entry": "index.js",
+  "permissions": ["show-osd", "file-system"]
+}
